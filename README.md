@@ -1,0 +1,40 @@
+# alibugra.com.tr
+
+My personal website: a short introduction, work and education, and ways to reach me.
+
+**Live:** [alibugra.com.tr](https://alibugra.com.tr)
+
+## About the site
+
+- Plain HTML, CSS and JavaScript, with no framework, build step or third-party requests
+- English and Turkish, switchable from the header and remembered between visits
+- An animated WebGL background that stays still when the visitor prefers reduced motion
+- Responsive from small phones to wide screens
+
+## Structure
+
+```
+index.html                 Page content (English)
+favicon.svg                Site icon
+assets/css/style.css       Styles
+assets/js/background.js    Animated background
+assets/js/language.js      Turkish translation and language switch
+assets/fonts/              Hanken Grotesk, subset to the characters used
+CNAME                      Custom domain for GitHub Pages
+```
+
+## Running locally
+
+```sh
+python3 -m http.server 8000
+```
+
+Then open <http://localhost:8000>.
+
+## Deployment
+
+GitHub Pages serves the `main` branch, so every push to `main` goes live.
+
+## License
+
+The code is released under the [MIT License](LICENSE). Hanken Grotesk is licensed under the [SIL Open Font License 1.1](assets/fonts/OFL.txt).
