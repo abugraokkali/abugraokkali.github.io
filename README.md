@@ -16,6 +16,7 @@ My personal website: a short introduction, work and education, and ways to reach
 ```
 index.html                 Page content (English)
 favicon.svg                Site icon
+favicon.ico, favicon.png   The same icon for search engines and older browsers
 assets/css/style.css       Styles
 assets/js/background.js    Animated background
 assets/js/language.js      Turkish translation and language switch
