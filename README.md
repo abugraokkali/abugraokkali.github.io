@@ -21,6 +21,7 @@ assets/js/background.js    Animated background
 assets/js/language.js      Turkish translation and language switch
 assets/images/             Preview image shown when the link is shared
 assets/fonts/              Hanken Grotesk, subset to the characters used
+robots.txt, sitemap.xml    Help search engines find the site
 CNAME                      Custom domain for GitHub Pages
 ```
 
