@@ -45,7 +45,8 @@
     }
   `;
 
-  const MAX_PIXELS = 1.8e6;
+  // Phones get a smaller canvas; the cloth is soft enough to scale up unnoticed.
+  const MAX_PIXELS = matchMedia('(pointer: coarse)').matches ? 2.5e5 : 1.8e6;
   const SPEED = 0.00016;
 
   const canvas = document.querySelector('.background');
@@ -80,8 +81,14 @@
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   };
 
+  let width = 0;
+  let height = 0;
+
   const resize = () => {
-    const { clientWidth: width, clientHeight: height } = canvas;
+    // Mobile browsers fire resize while scrolling; redraw only if the canvas really changed.
+    if (canvas.clientWidth === width && canvas.clientHeight === height) return;
+    width = canvas.clientWidth;
+    height = canvas.clientHeight;
     const scale = Math.min(devicePixelRatio || 1, 1.5, Math.sqrt(MAX_PIXELS / (width * height)));
     canvas.width = width * scale;
     canvas.height = height * scale;
