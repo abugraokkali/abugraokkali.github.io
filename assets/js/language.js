@@ -13,6 +13,9 @@
     history: 'Tüm geçmişim LinkedIn’de',
     contact: 'İletişim',
     invitation: 'İş, iş birliği ya da bir merhaba için.',
+    notFound: 'Sayfa\nbulunamadı.',
+    notFoundText: 'Bu adreste bir şey yok.',
+    home: 'Ana sayfaya git',
   };
 
   const STORAGE_KEY = 'lang';

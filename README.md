@@ -15,8 +15,10 @@ My personal website: a short introduction, work and education, and ways to reach
 
 ```
 index.html                 Page content (English)
+404.html                   Shown for addresses that do not exist
 favicon.svg                Site icon
 favicon.ico, favicon.png   The same icon for search engines and older browsers
+apple-touch-icon.png       The same icon for the iPhone home screen
 assets/css/style.css       Styles
 assets/js/background.js    Animated background
 assets/js/language.js      Turkish translation and language switch

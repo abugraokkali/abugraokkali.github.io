@@ -262,6 +262,11 @@ time,
   text-decoration-color: #fff;
 }
 
+/* Page not found */
+.home {
+  margin-top: 20px;
+}
+
 /* Contact */
 .contact {
   align-self: end;
